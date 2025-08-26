@@ -1,0 +1,9 @@
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+*.ipynb
+*.parquet
+*.feather
+posts_unified.csv
+user_likes.csv
+user_likes_tagged.csv
